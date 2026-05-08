@@ -254,7 +254,7 @@ All exceptions are handled centrally by `GlobalExceptionHandler` (`@RestControll
 ---
 
 
-Read the full article on Medium: [https://medium.com/@bouguern.mohamed]
+Read the full article on Medium: [Full Article](https://medium.com/@bouguern.mohamed/smart-rest-api-with-ai-semantic-validation-using-java-21-spring-boot-and-spring-ai-starter-model-25b504172396)
 
 ---
 
